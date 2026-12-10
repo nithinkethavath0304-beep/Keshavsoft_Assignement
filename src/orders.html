@@ -1,0 +1,91 @@
+{% set title = 'Orders' %}
+{% set filename = 'orders.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block content %}
+<div class="orbit-page-heading">
+    <div>
+        <h3>Orders</h3>
+        <p class="text-muted" id="orders-subtitle">Search, filter and inspect every order.</p>
+    </div>
+</div>
+
+<div class="page-content">
+    <section class="card">
+        <div class="card-header pb-0">
+            <form class="orbit-toolbar" id="orders-filters" role="search" onsubmit="return false">
+                <div class="position-relative">
+                    <label for="filter-q" class="visually-hidden">Search orders</label>
+                    <input type="search" id="filter-q" name="q" class="form-control"
+                        placeholder="Order ID, customer, email or city" autocomplete="off">
+                </div>
+                <div>
+                    <label for="filter-status" class="visually-hidden">Status</label>
+                    <select id="filter-status" name="status" class="form-select">
+                        <option value="">All statuses</option>
+                        <option>Delivered</option>
+                        <option>Shipped</option>
+                        <option>Processing</option>
+                        <option>Cancelled</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="filter-limit" class="visually-hidden">Rows per page</label>
+                    <select id="filter-limit" name="limit" class="form-select">
+                        <option value="10">10 / page</option>
+                        <option value="25">25 / page</option>
+                        <option value="50">50 / page</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-light" id="filter-reset">
+                    <i class="bi bi-arrow-counterclockwise me-1"></i>Reset
+                </button>
+            </form>
+        </div>
+
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover orbit-table" aria-describedby="orders-summary">
+                    <thead>
+                        <tr>
+                            <th scope="col" data-sort="id">Order</th>
+                            <th scope="col" data-sort="date">Date</th>
+                            <th scope="col" data-sort="customer">Customer</th>
+                            <th scope="col" data-sort="city" class="d-none d-lg-table-cell">City</th>
+                            <th scope="col" data-sort="items" class="d-none d-md-table-cell text-end">Items</th>
+                            <th scope="col" data-sort="total" class="text-end">Total</th>
+                            <th scope="col" data-sort="status">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-body"></tbody>
+                </table>
+            </div>
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 mt-3">
+                <p class="text-muted small mb-0" id="orders-summary" aria-live="polite"></p>
+                <nav aria-label="Orders pagination">
+                    <ul class="pagination pagination-primary mb-0" id="orders-pagination"></ul>
+                </nav>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- Order details modal (filled from /orders/:id) -->
+<div class="modal fade" id="order-modal" tabindex="-1" aria-labelledby="order-modal-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="order-modal-title">Order</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="order-modal-body"></div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block js %}
+<script type="module" src="assets/js/app/pages/orders.js"></script>
+{% endblock %}

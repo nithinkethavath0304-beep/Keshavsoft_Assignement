@@ -1,0 +1,351 @@
+// =============================================================================
+// Orbit Retail — custom components layered on top of Mazer.
+// Uses Bootstrap CSS variables so the same rules work in light and dark mode.
+// =============================================================================
+
+// ---- Sidebar brand ----------------------------------------------------------
+.sidebar-wrapper .sidebar-header .orbit-brand {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    text-decoration: none;
+    color: var(--bs-heading-color, #{$brand-ink});
+
+    img {
+        height: 34px;
+        width: 34px;
+    }
+    span {
+        font-size: 1.35rem;
+        line-height: 1.05;
+        display: flex;
+        flex-direction: column;
+    }
+    small {
+        font-size: .7rem;
+        font-weight: 600;
+        letter-spacing: .06em;
+        text-transform: uppercase;
+        color: var(--bs-secondary-color);
+    }
+}
+
+// ---- Top bar ----------------------------------------------------------------
+.orbit-topbar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    .burger-btn {
+        color: var(--bs-body-color);
+    }
+}
+
+.orbit-search {
+    position: relative;
+    align-items: center;
+    flex: 0 1 380px;
+
+    > .bi {
+        position: absolute;
+        left: .9rem;
+        color: var(--bs-secondary-color);
+        pointer-events: none;
+    }
+    .form-control.form-control {
+        padding-left: 2.5rem;
+        border-radius: 999px;
+        border-color: transparent;
+        background-color: var(--orbit-surface);
+        box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+        &:focus {
+            border-color: var(--bs-primary);
+            box-shadow: 0 0 0 .2rem rgba(var(--bs-primary-rgb), .15);
+        }
+    }
+}
+
+.btn-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: var(--orbit-surface);
+    border-color: transparent;
+    color: var(--bs-body-color);
+    &:hover, &:focus-visible, &.show {
+        background-color: var(--orbit-surface);
+        color: var(--bs-primary);
+        border-color: rgba(var(--bs-primary-rgb), .35);
+    }
+    .bi::before { vertical-align: middle; }
+}
+
+.orbit-user {
+    border-radius: 999px;
+    background-color: var(--orbit-surface);
+    border: 0;
+    .avatar-content { width: 34px; height: 34px; font-weight: 700; }
+    .orbit-user-name { color: var(--bs-heading-color); font-size: .9rem; }
+}
+
+.orbit-dropdown {
+    min-width: 300px;
+    border: 0;
+    border-radius: .75rem;
+}
+
+.orbit-notification-list {
+    max-height: 360px;
+    overflow-y: auto;
+}
+
+.orbit-notification {
+    display: flex;
+    gap: .75rem;
+    align-items: flex-start;
+    padding: .75rem 1rem;
+    white-space: normal;
+    border-bottom: 1px solid var(--bs-border-color-translucent);
+
+    &.unread {
+        background-color: rgba(var(--bs-primary-rgb), .06);
+        .fw-bold::after {
+            content: "";
+            display: inline-block;
+            width: .45rem;
+            height: .45rem;
+            margin-left: .4rem;
+            border-radius: 50%;
+            background: var(--bs-primary);
+            vertical-align: middle;
+        }
+    }
+}
+
+.orbit-notification-icon {
+    flex: none;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: .6rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.min-w-0 { min-width: 0; }
+
+// ---- Page heading -----------------------------------------------------------
+.orbit-page-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+
+    h3 { margin-bottom: .15rem; font-weight: 800; }
+    p { margin-bottom: 0; }
+}
+
+// ---- KPI cards --------------------------------------------------------------
+.orbit-kpi {
+    height: calc(100% - 1.5rem); // keep row heights equal (cards have mb-4 in Mazer)
+
+    .card-body {
+        display: flex;
+        gap: 1rem;
+        align-items: flex-start;
+        padding: 1.4rem;
+    }
+    .orbit-kpi-label {
+        font-size: .85rem;
+        font-weight: 600;
+        color: var(--bs-secondary-color);
+        margin-bottom: .25rem;
+    }
+    .orbit-kpi-value {
+        font-size: clamp(1.15rem, 1rem + .6vw, 1.55rem);
+        font-weight: 800;
+        color: var(--bs-heading-color);
+        margin-bottom: .35rem;
+        white-space: nowrap;
+    }
+    .stats-icon {
+        flex: none;
+        float: none;
+        margin: 0;
+    }
+
+    // Phones: stack icon above the figures so values never get squeezed
+    @media (max-width: 575.98px) {
+        .card-body { flex-direction: column; gap: .75rem; padding: 1rem; }
+        .stats-icon { width: 2.4rem; height: 2.4rem; i { font-size: 1.3rem; } }
+    }
+}
+
+// A little less page padding on phones (Mazer uses 2rem everywhere)
+@media (max-width: 575.98px) {
+    #main { padding: 1.25rem 1rem; }
+}
+
+// Extra colours for Mazer's .stats-icon (doubled class beats app-dark's
+// `html[data-bs-theme=dark] .stats-icon { background: black }`)
+.stats-icon.stats-icon {
+    &.teal   { background-color: #14b8a6; }
+    &.orange { background-color: #fb923c; }
+}
+
+.orbit-trend {
+    display: inline-flex;
+    align-items: center;
+    gap: .2rem;
+    font-size: .78rem;
+    font-weight: 700;
+    padding: .15rem .45rem;
+    border-radius: 999px;
+
+    &.up   { color: #15803d; background: rgba(34, 197, 94, .14); }
+    &.down { color: #b91c1c; background: rgba(239, 68, 68, .12); }
+}
+
+// ---- Cards & lists ----------------------------------------------------------
+.card-header.orbit-card-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+
+    h4 { margin-bottom: 0; }
+}
+
+.orbit-list-item {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    padding: .7rem 0;
+
+    & + & { border-top: 1px dashed var(--bs-border-color); }
+}
+
+.orbit-thumb {
+    flex: none;
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: .65rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    // colour comes from inline --orbit-tint (category colour)
+    color: var(--orbit-tint, var(--bs-primary));
+    background-color: color-mix(in srgb, var(--orbit-tint, var(--bs-primary)) 14%, transparent);
+}
+
+.progress.orbit-progress {
+    height: .4rem;
+    background-color: rgba(127, 140, 160, .18);
+}
+
+.orbit-legend-dot {
+    display: inline-block;
+    width: .6rem;
+    height: .6rem;
+    border-radius: 50%;
+    margin-right: .4rem;
+    background: var(--orbit-tint);
+}
+
+// ---- Tables -----------------------------------------------------------------
+.orbit-table {
+    margin-bottom: 0;
+    th {
+        font-size: .78rem;
+        text-transform: uppercase;
+        letter-spacing: .04em;
+        color: var(--bs-secondary-color);
+        white-space: nowrap;
+    }
+    td { vertical-align: middle; }
+    tbody tr[data-order-id] { cursor: pointer; }
+    tbody tr[data-order-id]:focus-visible {
+        outline: 2px solid var(--bs-primary);
+        outline-offset: -2px;
+    }
+}
+
+.orbit-sort {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+
+    .bi { opacity: .35; font-size: .7rem; }
+    &.active { color: var(--bs-primary); .bi { opacity: 1; } }
+}
+
+.orbit-status {
+    font-weight: 700;
+    white-space: nowrap;
+    .bi { margin-right: .3rem; }
+}
+
+// ---- Toolbar ----------------------------------------------------------------
+.orbit-toolbar {
+    display: grid;
+    gap: .75rem;
+    grid-template-columns: 1fr;
+
+    @media (min-width: 768px) {
+        grid-template-columns: minmax(200px, 1fr) auto auto auto;
+        align-items: center;
+    }
+}
+
+.orbit-chip-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+
+    .btn { border-radius: 999px; }
+}
+
+// ---- Product cards ----------------------------------------------------------
+.orbit-product {
+    height: calc(100% - 1.5rem);
+    transition: transform .15s ease, box-shadow .15s ease;
+
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 .5rem 1.25rem rgba(15, 23, 42, .08);
+    }
+    .orbit-thumb { width: 3.25rem; height: 3.25rem; font-size: 1.5rem; }
+    .orbit-product-price { font-size: 1.25rem; font-weight: 800; color: var(--bs-heading-color); }
+    .orbit-stars { color: #f59e0b; font-size: .8rem; letter-spacing: .05em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .orbit-product, .orbit-product:hover { transition: none; transform: none; }
+}
+
+// ---- Theme surface tokens ---------------------------------------------------
+:root, [data-bs-theme="light"] {
+    --orbit-surface: #ffffff;
+}
+[data-bs-theme="dark"] {
+    --orbit-surface: #1e1e2d;
+    .sidebar-wrapper .sidebar-header .orbit-brand { color: #fff; }
+    .orbit-user-name { color: #fff; }
+    .orbit-trend.up { color: #4ade80; }
+    .orbit-trend.down { color: #f87171; }
+}

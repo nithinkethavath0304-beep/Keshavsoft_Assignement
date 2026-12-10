@@ -1,0 +1,121 @@
+{% set title = 'Dashboard' %}
+{% set filename = 'index.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block content %}
+<div class="orbit-page-heading">
+    <div>
+        <h3>Sales overview</h3>
+        <p class="text-muted" id="dashboard-period">Loading reporting period…</p>
+    </div>
+    <a href="orders.html" class="btn btn-primary"><i class="bi bi-bag-check me-1"></i> View all orders</a>
+</div>
+
+<div class="page-content">
+    <!-- KPI cards: rendered from dashboard.kpis -->
+    <section class="row" id="kpi-cards" aria-label="Key metrics">
+        {% for i in range(4) %}
+        <div class="col-6 col-xl-3">
+            <div class="card orbit-kpi"><div class="card-body d-block">
+                <div class="placeholder-glow"><span class="placeholder col-6 mb-2"></span><span class="placeholder col-9 placeholder-lg"></span></div>
+            </div></div>
+        </div>
+        {% endfor %}
+    </section>
+
+    <section class="row">
+        <!-- Revenue vs target -->
+        <div class="col-12 col-xl-8">
+            <div class="card">
+                <div class="card-header orbit-card-header">
+                    <div>
+                        <h4>Revenue vs target</h4>
+                        <span class="small text-muted" id="revenue-summary">&nbsp;</span>
+                    </div>
+                    <div class="btn-group btn-group-sm" role="group" aria-label="Chart range" id="revenue-range">
+                        <input type="radio" class="btn-check" name="range" id="range-3" value="3" autocomplete="off">
+                        <label class="btn btn-outline-primary" for="range-3">3M</label>
+                        <input type="radio" class="btn-check" name="range" id="range-6" value="6" autocomplete="off">
+                        <label class="btn btn-outline-primary" for="range-6">6M</label>
+                        <input type="radio" class="btn-check" name="range" id="range-12" value="12" autocomplete="off" checked>
+                        <label class="btn btn-outline-primary" for="range-12">12M</label>
+                    </div>
+                </div>
+                <div class="card-body pt-0">
+                    <div id="chart-revenue" style="min-height: 320px"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sales by category -->
+        <div class="col-12 col-md-6 col-xl-4">
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="mb-0">Sales by category</h4>
+                    <span class="small text-muted orbit-period-label">&nbsp;</span>
+                </div>
+                <div class="card-body pt-0">
+                    <div id="chart-category" style="min-height: 320px"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top products (shown beside the category chart on md, under it on xl) -->
+        <div class="col-12 col-md-6 col-xl-4 order-xl-last">
+            <div class="card">
+                <div class="card-header orbit-card-header">
+                    <div>
+                        <h4>Top products</h4>
+                        <span class="small text-muted">By units sold</span>
+                    </div>
+                    <a href="products.html" class="small">All products</a>
+                </div>
+                <div class="card-body pt-0" id="top-products"></div>
+            </div>
+        </div>
+
+        <!-- Recent orders -->
+        <div class="col-12 col-xl-8">
+            <div class="card">
+                <div class="card-header orbit-card-header">
+                    <h4>Recent orders</h4>
+                    <a href="orders.html" class="btn btn-sm btn-light-primary">View all</a>
+                </div>
+                <div class="card-body pt-0" id="recent-orders"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="row">
+        <!-- Revenue by city -->
+        <div class="col-12 col-lg-7">
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="mb-0">Revenue by city</h4>
+                    <span class="small text-muted orbit-period-label">&nbsp;</span>
+                </div>
+                <div class="card-body pt-0">
+                    <div id="chart-city" style="min-height: 300px"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Order status -->
+        <div class="col-12 col-lg-5">
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="mb-0">Order status</h4>
+                    <span class="small text-muted orbit-period-label">&nbsp;</span>
+                </div>
+                <div class="card-body pt-0" id="status-breakdown"></div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block js %}
+<script src="assets/extensions/apexcharts/apexcharts.min.js"></script>
+<script type="module" src="assets/js/app/pages/dashboard.js"></script>
+{% endblock %}

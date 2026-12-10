@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Store",
+    "isTitle": true
+  },
+  {
+    "name": "Dashboard",
+    "url": "index.html",
+    "icon": "grid-1x2-fill"
+  },
+  {
+    "name": "Orders",
+    "url": "orders.html",
+    "icon": "bag-check-fill"
+  },
+  {
+    "name": "Products",
+    "url": "products.html",
+    "icon": "box-seam-fill"
+  },
+  {
+    "name": "Template",
+    "isTitle": true
+  },
+  {
+    "name": "Mazer UI kit",
+    "key": "component",
+    "icon": "grid-3x3-gap",
+    "submenu": [
+      {
+        "name": "Accordion",
+        "url": "component-accordion.html"
+      },
+      {
+        "name": "Alert",
+        "url": "component-alert.html"
+      },
+      {
+        "name": "Badge",
+        "url": "component-badge.html"
+      },
+      {
+        "name": "Breadcrumb",
+        "url": "component-breadcrumb.html"
+      },
+      {
+        "name": "Button",
+        "url": "component-button.html"
+      },
+      {
+        "name": "Card",
+        "url": "component-card.html"
+      },
+      {
+        "name": "Carousel",
+        "url": "component-carousel.html"
+      },
+      {
+        "name": "Collapse",
+        "url": "component-collapse.html"
+      },
+      {
+        "name": "Dropdown",
+        "url": "component-dropdown.html"
+      },
+      {
+        "name": "List Group",
+        "url": "component-list-group.html"
+      },
+      {
+        "name": "Modal",
+        "url": "component-modal.html"
+      },
+      {
+        "name": "Navs",
+        "url": "component-navs.html"
+      },
+      {
+        "name": "Pagination",
+        "url": "component-pagination.html"
+      },
+      {
+        "name": "Placeholder",
+        "url": "component-placeholder.html"
+      },
+      {
+        "name": "Progress",
+        "url": "component-progress.html"
+      },
+      {
+        "name": "Spinner",
+        "url": "component-spinner.html"
+      },
+      {
+        "name": "Toasts",
+        "url": "component-toasts.html"
+      },
+      {
+        "name": "Tooltip",
+        "url": "component-tooltip.html"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3964 @@
+{
+  "meta": {
+    "store": "Orbit Retail",
+    "currency": "INR",
+    "locale": "en-IN",
+    "generatedAt": "2026-11-30T23:59:00+05:30",
+    "reportingMonth": "2026-11"
+  },
+  "user": {
+    "name": "Aditi Verma",
+    "role": "Store Manager",
+    "email": "aditi.verma@example.com"
+  },
+  "notifications": [
+    {
+      "id": 1,
+      "type": "warning",
+      "icon": "exclamation-triangle",
+      "title": "Low stock",
+      "text": "Herbal Hair Oil Duo has only 9 units left.",
+      "time": "2026-11-30T18:20:00+05:30",
+      "read": false
+    },
+    {
+      "id": 2,
+      "type": "danger",
+      "icon": "x-octagon",
+      "title": "Out of stock",
+      "text": "Cork Yoga Mat sold out — reorder pending.",
+      "time": "2026-11-30T11:05:00+05:30",
+      "read": false
+    },
+    {
+      "id": 3,
+      "type": "success",
+      "icon": "trophy",
+      "title": "Target reached",
+      "text": "September revenue beat target by 4%.",
+      "time": "2026-10-01T09:00:00+05:30",
+      "read": true
+    },
+    {
+      "id": 4,
+      "type": "info",
+      "icon": "truck",
+      "title": "Courier update",
+      "text": "Shipping partner SLA changed for Kolkata.",
+      "time": "2026-11-28T15:40:00+05:30",
+      "read": true
+    }
+  ],
+  "monthlySales": [
+    {
+      "month": "2025-12",
+      "revenue": 455245,
+      "orders": 183,
+      "newCustomers": 56,
+      "visitors": 6750,
+      "target": 490000
+    },
+    {
+      "month": "2026-01",
+      "revenue": 340145,
+      "orders": 142,
+      "newCustomers": 43,
+      "visitors": 5419,
+      "target": 370000
+    },
+    {
+      "month": "2026-02",
+      "revenue": 368983,
+      "orders": 139,
+      "newCustomers": 39,
+      "visitors": 5493,
+      "target": 390000
+    },
+    {
+      "month": "2026-03",
+      "revenue": 409369,
+      "orders": 156,
+      "newCustomers": 45,
+      "visitors": 5301,
+      "target": 410000
+    },
+    {
+      "month": "2026-04",
+      "revenue": 441081,
+      "orders": 182,
+      "newCustomers": 59,
+      "visitors": 6306,
+      "target": 440000
+    },
+    {
+      "month": "2026-05",
+      "revenue": 444018,
+      "orders": 184,
+      "newCustomers": 53,
+      "visitors": 7504,
+      "target": 420000
+    },
+    {
+      "month": "2026-06",
+      "revenue": 394644,
+      "orders": 153,
+      "newCustomers": 55,
+      "visitors": 5156,
+      "target": 410000
+    },
+    {
+      "month": "2026-07",
+      "revenue": 480982,
+      "orders": 181,
+      "newCustomers": 60,
+      "visitors": 6248,
+      "target": 460000
+    },
+    {
+      "month": "2026-08",
+      "revenue": 495434,
+      "orders": 203,
+      "newCustomers": 61,
+      "visitors": 8086,
+      "target": 490000
+    },
+    {
+      "month": "2026-09",
+      "revenue": 582191,
+      "orders": 227,
+      "newCustomers": 66,
+      "visitors": 8556,
+      "target": 560000
+    },
+    {
+      "month": "2026-10",
+      "revenue": 620030,
+      "orders": 234,
+      "newCustomers": 80,
+      "visitors": 9120,
+      "target": 630000
+    },
+    {
+      "month": "2026-11",
+      "revenue": 629398,
+      "orders": 256,
+      "newCustomers": 83,
+      "visitors": 9386,
+      "target": 620000
+    }
+  ],
+  "products": [
+    {
+      "id": "PRD-101",
+      "name": "Aurora Wireless Earbuds",
+      "category": "Electronics",
+      "price": 3499,
+      "stock": 214,
+      "rating": 4.5
+    },
+    {
+      "id": "PRD-102",
+      "name": "Nimbus 10000mAh Power Bank",
+      "category": "Electronics",
+      "price": 1899,
+      "stock": 18,
+      "rating": 4.3
+    },
+    {
+      "id": "PRD-103",
+      "name": "Pixel Smart LED Desk Lamp",
+      "category": "Electronics",
+      "price": 2299,
+      "stock": 0,
+      "rating": 4.1
+    },
+    {
+      "id": "PRD-201",
+      "name": "Terra Cast-Iron Skillet",
+      "category": "Home & Kitchen",
+      "price": 1599,
+      "stock": 96,
+      "rating": 4.7
+    },
+    {
+      "id": "PRD-202",
+      "name": "Brew Pour-Over Coffee Set",
+      "category": "Home & Kitchen",
+      "price": 2499,
+      "stock": 42,
+      "rating": 4.6
+    },
+    {
+      "id": "PRD-203",
+      "name": "Linen Throw Blanket",
+      "category": "Home & Kitchen",
+      "price": 1299,
+      "stock": 7,
+      "rating": 4.2
+    },
+    {
+      "id": "PRD-301",
+      "name": "Monsoon Waterproof Jacket",
+      "category": "Fashion",
+      "price": 2999,
+      "stock": 63,
+      "rating": 4.4
+    },
+    {
+      "id": "PRD-302",
+      "name": "Cotton Kurta – Indigo",
+      "category": "Fashion",
+      "price": 1199,
+      "stock": 150,
+      "rating": 4.3
+    },
+    {
+      "id": "PRD-401",
+      "name": "Saffron Glow Face Serum",
+      "category": "Beauty",
+      "price": 899,
+      "stock": 120,
+      "rating": 4.0
+    },
+    {
+      "id": "PRD-402",
+      "name": "Herbal Hair Oil Duo",
+      "category": "Beauty",
+      "price": 549,
+      "stock": 9,
+      "rating": 4.2
+    },
+    {
+      "id": "PRD-501",
+      "name": "Trail Running Shoes",
+      "category": "Sports",
+      "price": 4499,
+      "stock": 38,
+      "rating": 4.6
+    },
+    {
+      "id": "PRD-502",
+      "name": "Cork Yoga Mat",
+      "category": "Sports",
+      "price": 1799,
+      "stock": 0,
+      "rating": 4.5
+    },
+    {
+      "id": "PRD-601",
+      "name": "The Quiet Engineer (Paperback)",
+      "category": "Books",
+      "price": 499,
+      "stock": 75,
+      "rating": 4.8
+    },
+    {
+      "id": "PRD-602",
+      "name": "Field Notes Journal Set",
+      "category": "Books",
+      "price": 699,
+      "stock": 54,
+      "rating": 4.4
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-10412",
+      "date": "2026-11-30",
+      "customer": {
+        "name": "Dev Kulkarni",
+        "email": "dev.kulkarni@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        },
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 3198,
+      "status": "Shipped",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10411",
+      "date": "2026-11-29",
+      "customer": {
+        "name": "Neel Patel",
+        "email": "neel.patel@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-501",
+          "qty": 1,
+          "price": 4499
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 8897,
+      "status": "Processing",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10410",
+      "date": "2026-11-29",
+      "customer": {
+        "name": "Anika Patel",
+        "email": "anika.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "total": 1299,
+      "status": "Shipped",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10409",
+      "date": "2026-11-28",
+      "customer": {
+        "name": "Tara Nair",
+        "email": "tara.nair@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 1899,
+      "status": "Shipped",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10408",
+      "date": "2026-11-27",
+      "customer": {
+        "name": "Meera Sharma",
+        "email": "meera.sharma@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-301",
+          "qty": 3,
+          "price": 2999
+        }
+      ],
+      "total": 8997,
+      "status": "Processing",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10407",
+      "date": "2026-11-27",
+      "customer": {
+        "name": "Diya Das",
+        "email": "diya.das@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        },
+        {
+          "productId": "PRD-102",
+          "qty": 2,
+          "price": 1899
+        }
+      ],
+      "total": 5397,
+      "status": "Processing",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10406",
+      "date": "2026-11-26",
+      "customer": {
+        "name": "Isha Patel",
+        "email": "isha.patel@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 3,
+          "price": 499
+        },
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        }
+      ],
+      "total": 4496,
+      "status": "Shipped",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10405",
+      "date": "2026-11-26",
+      "customer": {
+        "name": "Meera Patel",
+        "email": "meera.patel@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 2,
+          "price": 3499
+        }
+      ],
+      "total": 6998,
+      "status": "Processing",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10404",
+      "date": "2026-11-26",
+      "customer": {
+        "name": "Riya Sharma",
+        "email": "riya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        },
+        {
+          "productId": "PRD-201",
+          "qty": 2,
+          "price": 1599
+        }
+      ],
+      "total": 5697,
+      "status": "Processing",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10403",
+      "date": "2026-11-25",
+      "customer": {
+        "name": "Rahul Chatterjee",
+        "email": "rahul.chatterjee@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Shipped",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10402",
+      "date": "2026-11-25",
+      "customer": {
+        "name": "Sneha Singh",
+        "email": "sneha.singh@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10401",
+      "date": "2026-11-24",
+      "customer": {
+        "name": "Diya Patel",
+        "email": "diya.patel@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        },
+        {
+          "productId": "PRD-401",
+          "qty": 3,
+          "price": 899
+        }
+      ],
+      "total": 3996,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10400",
+      "date": "2026-11-24",
+      "customer": {
+        "name": "Meera Patel",
+        "email": "meera.patel@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 899,
+      "status": "Shipped",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10399",
+      "date": "2026-11-23",
+      "customer": {
+        "name": "Vihaan Das",
+        "email": "vihaan.das@example.com",
+        "city": "Kolkata"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Shipped",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10398",
+      "date": "2026-11-23",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        },
+        {
+          "productId": "PRD-502",
+          "qty": 2,
+          "price": 1799
+        }
+      ],
+      "total": 5197,
+      "status": "Shipped",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10397",
+      "date": "2026-11-23",
+      "customer": {
+        "name": "Tara Bose",
+        "email": "tara.bose@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 2,
+          "price": 1899
+        },
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        }
+      ],
+      "total": 5397,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10396",
+      "date": "2026-11-22",
+      "customer": {
+        "name": "Tara Nair",
+        "email": "tara.nair@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        },
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        },
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 4297,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10395",
+      "date": "2026-11-22",
+      "customer": {
+        "name": "Riya Pillai",
+        "email": "riya.pillai@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 2,
+          "price": 1599
+        }
+      ],
+      "total": 3198,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10394",
+      "date": "2026-11-21",
+      "customer": {
+        "name": "Diya Patel",
+        "email": "diya.patel@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-301",
+          "qty": 3,
+          "price": 2999
+        }
+      ],
+      "total": 12496,
+      "status": "Shipped",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10393",
+      "date": "2026-11-21",
+      "customer": {
+        "name": "Neel Patel",
+        "email": "neel.patel@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 1,
+          "price": 4499
+        }
+      ],
+      "total": 4499,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10392",
+      "date": "2026-11-20",
+      "customer": {
+        "name": "Isha Sharma",
+        "email": "isha.sharma@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 2,
+          "price": 4499
+        }
+      ],
+      "total": 8998,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10391",
+      "date": "2026-11-19",
+      "customer": {
+        "name": "Yash Mehta",
+        "email": "yash.mehta@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 3,
+          "price": 2499
+        },
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 8396,
+      "status": "Shipped",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10390",
+      "date": "2026-11-18",
+      "customer": {
+        "name": "Riya Sharma",
+        "email": "riya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        },
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        }
+      ],
+      "total": 2148,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10389",
+      "date": "2026-11-18",
+      "customer": {
+        "name": "Isha Chatterjee",
+        "email": "isha.chatterjee@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 2,
+          "price": 1599
+        }
+      ],
+      "total": 3198,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10388",
+      "date": "2026-11-18",
+      "customer": {
+        "name": "Pooja Kulkarni",
+        "email": "pooja.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-301",
+          "qty": 3,
+          "price": 2999
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 13395,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10387",
+      "date": "2026-11-17",
+      "customer": {
+        "name": "Riya Sharma",
+        "email": "riya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 899,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10386",
+      "date": "2026-11-17",
+      "customer": {
+        "name": "Tara Bose",
+        "email": "tara.bose@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 4897,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10385",
+      "date": "2026-11-17",
+      "customer": {
+        "name": "Meera Menon",
+        "email": "meera.menon@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10384",
+      "date": "2026-11-16",
+      "customer": {
+        "name": "Nisha Menon",
+        "email": "nisha.menon@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 2,
+          "price": 2499
+        }
+      ],
+      "total": 4998,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10383",
+      "date": "2026-11-15",
+      "customer": {
+        "name": "Diya Patel",
+        "email": "diya.patel@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 2,
+          "price": 3499
+        }
+      ],
+      "total": 6998,
+      "status": "Cancelled",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10382",
+      "date": "2026-11-14",
+      "customer": {
+        "name": "Pooja Gupta",
+        "email": "pooja.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        },
+        {
+          "productId": "PRD-102",
+          "qty": 3,
+          "price": 1899
+        }
+      ],
+      "total": 7395,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10381",
+      "date": "2026-11-14",
+      "customer": {
+        "name": "Vihaan Das",
+        "email": "vihaan.das@example.com",
+        "city": "Kolkata"
+      },
+      "items": [
+        {
+          "productId": "PRD-502",
+          "qty": 1,
+          "price": 1799
+        }
+      ],
+      "total": 1799,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10380",
+      "date": "2026-11-13",
+      "customer": {
+        "name": "Yash Mehta",
+        "email": "yash.mehta@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        },
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        }
+      ],
+      "total": 6397,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10379",
+      "date": "2026-11-13",
+      "customer": {
+        "name": "Kavya Gupta",
+        "email": "kavya.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 3,
+          "price": 549
+        },
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "total": 2946,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10378",
+      "date": "2026-11-13",
+      "customer": {
+        "name": "Isha Patel",
+        "email": "isha.patel@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 1899,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10377",
+      "date": "2026-11-12",
+      "customer": {
+        "name": "Meera Gupta",
+        "email": "meera.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Cancelled",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10376",
+      "date": "2026-11-11",
+      "customer": {
+        "name": "Pooja Gupta",
+        "email": "pooja.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-502",
+          "qty": 1,
+          "price": 1799
+        },
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "total": 7597,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10375",
+      "date": "2026-11-11",
+      "customer": {
+        "name": "Tara Nair",
+        "email": "tara.nair@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "total": 1299,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10374",
+      "date": "2026-11-11",
+      "customer": {
+        "name": "Dev Kulkarni",
+        "email": "dev.kulkarni@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-502",
+          "qty": 1,
+          "price": 1799
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 3,
+          "price": 3499
+        }
+      ],
+      "total": 12296,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10373",
+      "date": "2026-11-10",
+      "customer": {
+        "name": "Ishaan Menon",
+        "email": "ishaan.menon@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        }
+      ],
+      "total": 6498,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10372",
+      "date": "2026-11-09",
+      "customer": {
+        "name": "Dev Joshi",
+        "email": "dev.joshi@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 4398,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10371",
+      "date": "2026-11-09",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "total": 2299,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10370",
+      "date": "2026-11-08",
+      "customer": {
+        "name": "Saanvi Nair",
+        "email": "saanvi.nair@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10369",
+      "date": "2026-11-07",
+      "customer": {
+        "name": "Dev Kulkarni",
+        "email": "dev.kulkarni@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 2,
+          "price": 2499
+        }
+      ],
+      "total": 4998,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10368",
+      "date": "2026-11-07",
+      "customer": {
+        "name": "Anika Mehta",
+        "email": "anika.mehta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        },
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 4197,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10367",
+      "date": "2026-11-06",
+      "customer": {
+        "name": "Ananya Joshi",
+        "email": "ananya.joshi@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 3,
+          "price": 899
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 2,
+          "price": 3499
+        }
+      ],
+      "total": 9695,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10366",
+      "date": "2026-11-06",
+      "customer": {
+        "name": "Ishaan Pillai",
+        "email": "ishaan.pillai@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        }
+      ],
+      "total": 549,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10365",
+      "date": "2026-11-06",
+      "customer": {
+        "name": "Rahul Chatterjee",
+        "email": "rahul.chatterjee@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-602",
+          "qty": 1,
+          "price": 699
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        },
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 4397,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10364",
+      "date": "2026-11-05",
+      "customer": {
+        "name": "Rohan Singh",
+        "email": "rohan.singh@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-602",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "total": 699,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10363",
+      "date": "2026-11-05",
+      "customer": {
+        "name": "Sneha Singh",
+        "email": "sneha.singh@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10362",
+      "date": "2026-11-05",
+      "customer": {
+        "name": "Isha Sharma",
+        "email": "isha.sharma@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        }
+      ],
+      "total": 1599,
+      "status": "Cancelled",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10361",
+      "date": "2026-11-04",
+      "customer": {
+        "name": "Vihaan Das",
+        "email": "vihaan.das@example.com",
+        "city": "Kolkata"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        },
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "total": 2848,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10360",
+      "date": "2026-11-04",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        }
+      ],
+      "total": 2999,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10359",
+      "date": "2026-11-03",
+      "customer": {
+        "name": "Tara Bose",
+        "email": "tara.bose@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 1899,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10358",
+      "date": "2026-11-02",
+      "customer": {
+        "name": "Tara Bose",
+        "email": "tara.bose@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-502",
+          "qty": 1,
+          "price": 1799
+        }
+      ],
+      "total": 1799,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10357",
+      "date": "2026-11-02",
+      "customer": {
+        "name": "Isha Patel",
+        "email": "isha.patel@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 499,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10356",
+      "date": "2026-11-01",
+      "customer": {
+        "name": "Vihaan Rao",
+        "email": "vihaan.rao@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 2,
+          "price": 549
+        },
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        }
+      ],
+      "total": 4097,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10355",
+      "date": "2026-10-31",
+      "customer": {
+        "name": "Ananya Joshi",
+        "email": "ananya.joshi@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 1,
+          "price": 4499
+        }
+      ],
+      "total": 4499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10354",
+      "date": "2026-10-30",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 3,
+          "price": 1599
+        },
+        {
+          "productId": "PRD-602",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "total": 5496,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10353",
+      "date": "2026-10-29",
+      "customer": {
+        "name": "Ishaan Menon",
+        "email": "ishaan.menon@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10352",
+      "date": "2026-10-28",
+      "customer": {
+        "name": "Aarav Gupta",
+        "email": "aarav.gupta@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 2,
+          "price": 1199
+        }
+      ],
+      "total": 3297,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10351",
+      "date": "2026-10-27",
+      "customer": {
+        "name": "Nisha Menon",
+        "email": "nisha.menon@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 2,
+          "price": 2499
+        }
+      ],
+      "total": 4998,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10350",
+      "date": "2026-10-27",
+      "customer": {
+        "name": "Yash Joshi",
+        "email": "yash.joshi@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10349",
+      "date": "2026-10-26",
+      "customer": {
+        "name": "Rahul Chatterjee",
+        "email": "rahul.chatterjee@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        }
+      ],
+      "total": 549,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10348",
+      "date": "2026-10-26",
+      "customer": {
+        "name": "Riya Menon",
+        "email": "riya.menon@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 1899,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10347",
+      "date": "2026-10-26",
+      "customer": {
+        "name": "Kavya Pillai",
+        "email": "kavya.pillai@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10346",
+      "date": "2026-10-25",
+      "customer": {
+        "name": "Anika Kulkarni",
+        "email": "anika.kulkarni@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        },
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 1698,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10345",
+      "date": "2026-10-24",
+      "customer": {
+        "name": "Anika Kulkarni",
+        "email": "anika.kulkarni@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        }
+      ],
+      "total": 549,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10344",
+      "date": "2026-10-23",
+      "customer": {
+        "name": "Yash Patel",
+        "email": "yash.patel@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 1,
+          "price": 4499
+        }
+      ],
+      "total": 4499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10343",
+      "date": "2026-10-23",
+      "customer": {
+        "name": "Meera Menon",
+        "email": "meera.menon@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-602",
+          "qty": 3,
+          "price": 699
+        }
+      ],
+      "total": 5596,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10342",
+      "date": "2026-10-22",
+      "customer": {
+        "name": "Nisha Kulkarni",
+        "email": "nisha.kulkarni@example.com",
+        "city": "Kolkata"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 2,
+          "price": 499
+        }
+      ],
+      "total": 998,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10341",
+      "date": "2026-10-22",
+      "customer": {
+        "name": "Isha Chatterjee",
+        "email": "isha.chatterjee@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        }
+      ],
+      "total": 1599,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10340",
+      "date": "2026-10-22",
+      "customer": {
+        "name": "Aarav Patel",
+        "email": "aarav.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 1398,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10339",
+      "date": "2026-10-21",
+      "customer": {
+        "name": "Rahul Menon",
+        "email": "rahul.menon@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-502",
+          "qty": 1,
+          "price": 1799
+        },
+        {
+          "productId": "PRD-601",
+          "qty": 2,
+          "price": 499
+        },
+        {
+          "productId": "PRD-501",
+          "qty": 1,
+          "price": 4499
+        }
+      ],
+      "total": 7296,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10338",
+      "date": "2026-10-21",
+      "customer": {
+        "name": "Isha Sharma",
+        "email": "isha.sharma@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 899,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10337",
+      "date": "2026-10-20",
+      "customer": {
+        "name": "Meera Patel",
+        "email": "meera.patel@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10336",
+      "date": "2026-10-20",
+      "customer": {
+        "name": "Dev Joshi",
+        "email": "dev.joshi@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-601",
+          "qty": 3,
+          "price": 499
+        },
+        {
+          "productId": "PRD-602",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "total": 5695,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10335",
+      "date": "2026-10-19",
+      "customer": {
+        "name": "Rahul Menon",
+        "email": "rahul.menon@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 2798,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10334",
+      "date": "2026-10-19",
+      "customer": {
+        "name": "Ananya Joshi",
+        "email": "ananya.joshi@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 2499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10333",
+      "date": "2026-10-18",
+      "customer": {
+        "name": "Meera Patel",
+        "email": "meera.patel@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-203",
+          "qty": 2,
+          "price": 1299
+        },
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 3497,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10332",
+      "date": "2026-10-17",
+      "customer": {
+        "name": "Meera Sharma",
+        "email": "meera.sharma@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 899,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10331",
+      "date": "2026-10-17",
+      "customer": {
+        "name": "Isha Chatterjee",
+        "email": "isha.chatterjee@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 2,
+          "price": 899
+        }
+      ],
+      "total": 1798,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10330",
+      "date": "2026-10-16",
+      "customer": {
+        "name": "Pooja Gupta",
+        "email": "pooja.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        }
+      ],
+      "total": 1599,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10329",
+      "date": "2026-10-15",
+      "customer": {
+        "name": "Isha Patel",
+        "email": "isha.patel@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 499,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10328",
+      "date": "2026-10-15",
+      "customer": {
+        "name": "Rahul Chatterjee",
+        "email": "rahul.chatterjee@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 3,
+          "price": 4499
+        },
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-102",
+          "qty": 3,
+          "price": 1899
+        }
+      ],
+      "total": 20093,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10327",
+      "date": "2026-10-15",
+      "customer": {
+        "name": "Riya Menon",
+        "email": "riya.menon@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-103",
+          "qty": 2,
+          "price": 2299
+        }
+      ],
+      "total": 4598,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10326",
+      "date": "2026-10-14",
+      "customer": {
+        "name": "Tara Nair",
+        "email": "tara.nair@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        },
+        {
+          "productId": "PRD-301",
+          "qty": 2,
+          "price": 2999
+        }
+      ],
+      "total": 7297,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10325",
+      "date": "2026-10-14",
+      "customer": {
+        "name": "Aarav Patel",
+        "email": "aarav.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        },
+        {
+          "productId": "PRD-501",
+          "qty": 1,
+          "price": 4499
+        }
+      ],
+      "total": 6098,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10324",
+      "date": "2026-10-13",
+      "customer": {
+        "name": "Aarav Gupta",
+        "email": "aarav.gupta@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        },
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 4898,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10323",
+      "date": "2026-10-13",
+      "customer": {
+        "name": "Tara Bose",
+        "email": "tara.bose@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 3,
+          "price": 1899
+        }
+      ],
+      "total": 5697,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10322",
+      "date": "2026-10-13",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 3098,
+      "status": "Cancelled",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10321",
+      "date": "2026-10-12",
+      "customer": {
+        "name": "Kavya Pillai",
+        "email": "kavya.pillai@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 1899,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10320",
+      "date": "2026-10-11",
+      "customer": {
+        "name": "Kavya Pillai",
+        "email": "kavya.pillai@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        },
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        }
+      ],
+      "total": 3498,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10319",
+      "date": "2026-10-11",
+      "customer": {
+        "name": "Neel Pillai",
+        "email": "neel.pillai@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10318",
+      "date": "2026-10-11",
+      "customer": {
+        "name": "Neel Pillai",
+        "email": "neel.pillai@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        }
+      ],
+      "total": 1599,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10317",
+      "date": "2026-10-10",
+      "customer": {
+        "name": "Rohan Singh",
+        "email": "rohan.singh@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-602",
+          "qty": 2,
+          "price": 699
+        },
+        {
+          "productId": "PRD-203",
+          "qty": 3,
+          "price": 1299
+        }
+      ],
+      "total": 5295,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10316",
+      "date": "2026-10-10",
+      "customer": {
+        "name": "Ananya Joshi",
+        "email": "ananya.joshi@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 899,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10315",
+      "date": "2026-10-10",
+      "customer": {
+        "name": "Dev Kulkarni",
+        "email": "dev.kulkarni@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10314",
+      "date": "2026-10-09",
+      "customer": {
+        "name": "Anika Patel",
+        "email": "anika.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 1398,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10313",
+      "date": "2026-10-09",
+      "customer": {
+        "name": "Riya Menon",
+        "email": "riya.menon@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10312",
+      "date": "2026-10-09",
+      "customer": {
+        "name": "Isha Patel",
+        "email": "isha.patel@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10311",
+      "date": "2026-10-08",
+      "customer": {
+        "name": "Rahul Menon",
+        "email": "rahul.menon@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 899,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10310",
+      "date": "2026-10-08",
+      "customer": {
+        "name": "Meera Patel",
+        "email": "meera.patel@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 5398,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10309",
+      "date": "2026-10-07",
+      "customer": {
+        "name": "Anika Mehta",
+        "email": "anika.mehta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 3,
+          "price": 3499
+        }
+      ],
+      "total": 10497,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10308",
+      "date": "2026-10-07",
+      "customer": {
+        "name": "Aarav Patel",
+        "email": "aarav.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 1,
+          "price": 4499
+        },
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "total": 6798,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10307",
+      "date": "2026-10-07",
+      "customer": {
+        "name": "Yash Joshi",
+        "email": "yash.joshi@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 3,
+          "price": 4499
+        }
+      ],
+      "total": 13497,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10306",
+      "date": "2026-10-06",
+      "customer": {
+        "name": "Diya Sharma",
+        "email": "diya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-301",
+          "qty": 2,
+          "price": 2999
+        }
+      ],
+      "total": 5998,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10305",
+      "date": "2026-10-05",
+      "customer": {
+        "name": "Pooja Gupta",
+        "email": "pooja.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10304",
+      "date": "2026-10-05",
+      "customer": {
+        "name": "Riya Sharma",
+        "email": "riya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 3,
+          "price": 3499
+        }
+      ],
+      "total": 14695,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10303",
+      "date": "2026-10-05",
+      "customer": {
+        "name": "Diya Patel",
+        "email": "diya.patel@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        }
+      ],
+      "total": 549,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10302",
+      "date": "2026-10-04",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "total": 2299,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10301",
+      "date": "2026-10-04",
+      "customer": {
+        "name": "Pooja Gupta",
+        "email": "pooja.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        },
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        }
+      ],
+      "total": 4198,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10300",
+      "date": "2026-10-03",
+      "customer": {
+        "name": "Meera Sharma",
+        "email": "meera.sharma@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        },
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 1448,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10299",
+      "date": "2026-10-03",
+      "customer": {
+        "name": "Pooja Kulkarni",
+        "email": "pooja.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 899,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10298",
+      "date": "2026-10-03",
+      "customer": {
+        "name": "Meera Gupta",
+        "email": "meera.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        }
+      ],
+      "total": 2999,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10297",
+      "date": "2026-10-02",
+      "customer": {
+        "name": "Vihaan Das",
+        "email": "vihaan.das@example.com",
+        "city": "Kolkata"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 3,
+          "price": 1599
+        },
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        }
+      ],
+      "total": 7096,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10296",
+      "date": "2026-10-02",
+      "customer": {
+        "name": "Nisha Kulkarni",
+        "email": "nisha.kulkarni@example.com",
+        "city": "Kolkata"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        },
+        {
+          "productId": "PRD-602",
+          "qty": 2,
+          "price": 699
+        }
+      ],
+      "total": 1947,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10295",
+      "date": "2026-10-01",
+      "customer": {
+        "name": "Anika Kulkarni",
+        "email": "anika.kulkarni@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 1,
+          "price": 4499
+        }
+      ],
+      "total": 4499,
+      "status": "Cancelled",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10294",
+      "date": "2026-10-01",
+      "customer": {
+        "name": "Vihaan Rao",
+        "email": "vihaan.rao@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 2499,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10293",
+      "date": "2026-10-01",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 2,
+          "price": 549
+        }
+      ],
+      "total": 1098,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10292",
+      "date": "2026-09-30",
+      "customer": {
+        "name": "Aarav Patel",
+        "email": "aarav.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 3,
+          "price": 1199
+        }
+      ],
+      "total": 4096,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10291",
+      "date": "2026-09-29",
+      "customer": {
+        "name": "Riya Menon",
+        "email": "riya.menon@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        }
+      ],
+      "total": 549,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10290",
+      "date": "2026-09-28",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10289",
+      "date": "2026-09-27",
+      "customer": {
+        "name": "Anika Patel",
+        "email": "anika.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-301",
+          "qty": 3,
+          "price": 2999
+        },
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 13045,
+      "status": "Cancelled",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10288",
+      "date": "2026-09-27",
+      "customer": {
+        "name": "Diya Das",
+        "email": "diya.das@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 2499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10287",
+      "date": "2026-09-26",
+      "customer": {
+        "name": "Riya Pillai",
+        "email": "riya.pillai@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10286",
+      "date": "2026-09-26",
+      "customer": {
+        "name": "Aarav Gupta",
+        "email": "aarav.gupta@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 2,
+          "price": 4499
+        }
+      ],
+      "total": 8998,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10285",
+      "date": "2026-09-26",
+      "customer": {
+        "name": "Kavya Pillai",
+        "email": "kavya.pillai@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10284",
+      "date": "2026-09-25",
+      "customer": {
+        "name": "Rohan Singh",
+        "email": "rohan.singh@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        }
+      ],
+      "total": 1599,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10283",
+      "date": "2026-09-25",
+      "customer": {
+        "name": "Dev Kulkarni",
+        "email": "dev.kulkarni@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10282",
+      "date": "2026-09-25",
+      "customer": {
+        "name": "Anika Mehta",
+        "email": "anika.mehta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 2499,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10281",
+      "date": "2026-09-24",
+      "customer": {
+        "name": "Diya Das",
+        "email": "diya.das@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 499,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10280",
+      "date": "2026-09-23",
+      "customer": {
+        "name": "Diya Sharma",
+        "email": "diya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10279",
+      "date": "2026-09-23",
+      "customer": {
+        "name": "Yash Joshi",
+        "email": "yash.joshi@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        }
+      ],
+      "total": 549,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10278",
+      "date": "2026-09-22",
+      "customer": {
+        "name": "Vihaan Rao",
+        "email": "vihaan.rao@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10277",
+      "date": "2026-09-22",
+      "customer": {
+        "name": "Diya Patel",
+        "email": "diya.patel@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 1899,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10276",
+      "date": "2026-09-22",
+      "customer": {
+        "name": "Vihaan Das",
+        "email": "vihaan.das@example.com",
+        "city": "Kolkata"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        },
+        {
+          "productId": "PRD-501",
+          "qty": 2,
+          "price": 4499
+        }
+      ],
+      "total": 9497,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10275",
+      "date": "2026-09-21",
+      "customer": {
+        "name": "Neel Pillai",
+        "email": "neel.pillai@example.com",
+        "city": "Delhi"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 2,
+          "price": 1199
+        }
+      ],
+      "total": 2398,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10274",
+      "date": "2026-09-20",
+      "customer": {
+        "name": "Kavya Gupta",
+        "email": "kavya.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 1899,
+      "status": "Cancelled",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10273",
+      "date": "2026-09-20",
+      "customer": {
+        "name": "Yash Joshi",
+        "email": "yash.joshi@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 5398,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10272",
+      "date": "2026-09-19",
+      "customer": {
+        "name": "Isha Sharma",
+        "email": "isha.sharma@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10271",
+      "date": "2026-09-19",
+      "customer": {
+        "name": "Dev Joshi",
+        "email": "dev.joshi@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        },
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 2448,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10270",
+      "date": "2026-09-18",
+      "customer": {
+        "name": "Ishaan Pillai",
+        "email": "ishaan.pillai@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 899,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10269",
+      "date": "2026-09-18",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 499,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10268",
+      "date": "2026-09-17",
+      "customer": {
+        "name": "Riya Menon",
+        "email": "riya.menon@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 2,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-203",
+          "qty": 1,
+          "price": 1299
+        }
+      ],
+      "total": 10196,
+      "status": "Cancelled",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10267",
+      "date": "2026-09-17",
+      "customer": {
+        "name": "Tara Nair",
+        "email": "tara.nair@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        }
+      ],
+      "total": 3499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10266",
+      "date": "2026-09-16",
+      "customer": {
+        "name": "Karan Kulkarni",
+        "email": "karan.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-602",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "total": 699,
+      "status": "Cancelled",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10265",
+      "date": "2026-09-16",
+      "customer": {
+        "name": "Meera Bose",
+        "email": "meera.bose@example.com",
+        "city": "Pune"
+      },
+      "items": [
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        }
+      ],
+      "total": 3198,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10264",
+      "date": "2026-09-16",
+      "customer": {
+        "name": "Vihaan Das",
+        "email": "vihaan.das@example.com",
+        "city": "Kolkata"
+      },
+      "items": [
+        {
+          "productId": "PRD-501",
+          "qty": 2,
+          "price": 4499
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 2,
+          "price": 3499
+        }
+      ],
+      "total": 15996,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10263",
+      "date": "2026-09-15",
+      "customer": {
+        "name": "Rohan Singh",
+        "email": "rohan.singh@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        },
+        {
+          "productId": "PRD-202",
+          "qty": 3,
+          "price": 2499
+        }
+      ],
+      "total": 9396,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10262",
+      "date": "2026-09-14",
+      "customer": {
+        "name": "Kavya Gupta",
+        "email": "kavya.gupta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-103",
+          "qty": 2,
+          "price": 2299
+        },
+        {
+          "productId": "PRD-101",
+          "qty": 2,
+          "price": 3499
+        }
+      ],
+      "total": 11596,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10261",
+      "date": "2026-09-14",
+      "customer": {
+        "name": "Dev Joshi",
+        "email": "dev.joshi@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10260",
+      "date": "2026-09-13",
+      "customer": {
+        "name": "Riya Sharma",
+        "email": "riya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 1,
+          "price": 549
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1748,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10259",
+      "date": "2026-09-12",
+      "customer": {
+        "name": "Anika Patel",
+        "email": "anika.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-103",
+          "qty": 1,
+          "price": 2299
+        },
+        {
+          "productId": "PRD-601",
+          "qty": 1,
+          "price": 499
+        }
+      ],
+      "total": 2798,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10258",
+      "date": "2026-09-12",
+      "customer": {
+        "name": "Anika Mehta",
+        "email": "anika.mehta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 4698,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10257",
+      "date": "2026-09-11",
+      "customer": {
+        "name": "Saanvi Nair",
+        "email": "saanvi.nair@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-201",
+          "qty": 1,
+          "price": 1599
+        },
+        {
+          "productId": "PRD-203",
+          "qty": 3,
+          "price": 1299
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 2,
+          "price": 1199
+        }
+      ],
+      "total": 7894,
+      "status": "Delivered",
+      "payment": "COD"
+    },
+    {
+      "id": "ORD-10256",
+      "date": "2026-09-10",
+      "customer": {
+        "name": "Anika Mehta",
+        "email": "anika.mehta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-602",
+          "qty": 3,
+          "price": 699
+        }
+      ],
+      "total": 2097,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10255",
+      "date": "2026-09-09",
+      "customer": {
+        "name": "Tara Nair",
+        "email": "tara.nair@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 2499,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10254",
+      "date": "2026-09-09",
+      "customer": {
+        "name": "Anika Mehta",
+        "email": "anika.mehta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Cancelled",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10253",
+      "date": "2026-09-08",
+      "customer": {
+        "name": "Aarav Patel",
+        "email": "aarav.patel@example.com",
+        "city": "Chennai"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-502",
+          "qty": 3,
+          "price": 1799
+        }
+      ],
+      "total": 8896,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10252",
+      "date": "2026-09-07",
+      "customer": {
+        "name": "Nisha Menon",
+        "email": "nisha.menon@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 1,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-201",
+          "qty": 2,
+          "price": 1599
+        }
+      ],
+      "total": 6697,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    },
+    {
+      "id": "ORD-10251",
+      "date": "2026-09-06",
+      "customer": {
+        "name": "Neel Kulkarni",
+        "email": "neel.kulkarni@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-203",
+          "qty": 3,
+          "price": 1299
+        },
+        {
+          "productId": "PRD-602",
+          "qty": 1,
+          "price": 699
+        }
+      ],
+      "total": 4596,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10250",
+      "date": "2026-09-06",
+      "customer": {
+        "name": "Diya Das",
+        "email": "diya.das@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 2499,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10249",
+      "date": "2026-09-05",
+      "customer": {
+        "name": "Yash Joshi",
+        "email": "yash.joshi@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-101",
+          "qty": 2,
+          "price": 3499
+        },
+        {
+          "productId": "PRD-602",
+          "qty": 3,
+          "price": 699
+        }
+      ],
+      "total": 9095,
+      "status": "Cancelled",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10248",
+      "date": "2026-09-05",
+      "customer": {
+        "name": "Diya Sharma",
+        "email": "diya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-102",
+          "qty": 1,
+          "price": 1899
+        }
+      ],
+      "total": 1899,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10247",
+      "date": "2026-09-05",
+      "customer": {
+        "name": "Pooja Kulkarni",
+        "email": "pooja.kulkarni@example.com",
+        "city": "Hyderabad"
+      },
+      "items": [
+        {
+          "productId": "PRD-402",
+          "qty": 2,
+          "price": 549
+        }
+      ],
+      "total": 1098,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10246",
+      "date": "2026-09-04",
+      "customer": {
+        "name": "Nisha Menon",
+        "email": "nisha.menon@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 2499,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10245",
+      "date": "2026-09-04",
+      "customer": {
+        "name": "Rohan Singh",
+        "email": "rohan.singh@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10244",
+      "date": "2026-09-03",
+      "customer": {
+        "name": "Saanvi Nair",
+        "email": "saanvi.nair@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-502",
+          "qty": 1,
+          "price": 1799
+        }
+      ],
+      "total": 1799,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10243",
+      "date": "2026-09-02",
+      "customer": {
+        "name": "Diya Sharma",
+        "email": "diya.sharma@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-302",
+          "qty": 1,
+          "price": 1199
+        }
+      ],
+      "total": 1199,
+      "status": "Delivered",
+      "payment": "Card"
+    },
+    {
+      "id": "ORD-10242",
+      "date": "2026-09-01",
+      "customer": {
+        "name": "Yash Mehta",
+        "email": "yash.mehta@example.com",
+        "city": "Mumbai"
+      },
+      "items": [
+        {
+          "productId": "PRD-401",
+          "qty": 1,
+          "price": 899
+        },
+        {
+          "productId": "PRD-202",
+          "qty": 1,
+          "price": 2499
+        }
+      ],
+      "total": 3398,
+      "status": "Delivered",
+      "payment": "UPI"
+    },
+    {
+      "id": "ORD-10241",
+      "date": "2026-09-01",
+      "customer": {
+        "name": "Anika Mehta",
+        "email": "anika.mehta@example.com",
+        "city": "Bengaluru"
+      },
+      "items": [
+        {
+          "productId": "PRD-301",
+          "qty": 1,
+          "price": 2999
+        },
+        {
+          "productId": "PRD-302",
+          "qty": 2,
+          "price": 1199
+        }
+      ],
+      "total": 5397,
+      "status": "Delivered",
+      "payment": "Net Banking"
+    }
+  ]
+}
